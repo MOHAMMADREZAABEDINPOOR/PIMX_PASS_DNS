@@ -1,59 +1,86 @@
-<div align="center">
+<div dir="rtl">
 
-<a href="https://pimxpassdns.pages.dev/"><img src="assets/readme/hero.gif" width="1200" alt="PIMX PASS DNS: original animated 3D illustration" /></a>
+<!-- PIMX README · PIMX_PASS_DNS · generated, ink-night theme -->
+<p align="center">
+  <a href="https://pimxpassdns.pages.dev"><img src="assets/pimx-readme/hero.fa.svg" width="100%" alt="PIMX PASS / DNS: سریع‌ترین DNS رو روی اینترنت خودت پیدا کن، نه اینترنت یکی دیگه."/></a>
+</p>
+<p align="center">
+  <a href="https://pimxpassdns.pages.dev"><img src="assets/pimx-readme/btn-live.fa.svg" height="52" alt="نسخه‌ی آنلاین"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_DNS"><img src="assets/pimx-readme/btn-x0.fa.svg" height="52" alt="سورس"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-[English](README.md) · [فارسی](README.fa.md) · [Live website ↗](https://pimxpassdns.pages.dev/)
+<p align="center"><img src="assets/pimx-readme/01-toc.fa.svg" width="100%" alt="دفترچه‌ی آزمایشگاه"/></p>
 
-[![Live GitHub statistics](https://raw.githubusercontent.com/MOHAMMADREZAABEDINPOOR/MOHAMMADREZAABEDINPOOR/main/assets/readme/live-PIMX_PASS_DNS.svg)](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_DNS)
+<p align="center"><img src="assets/pimx-readme/02-story.fa.svg" width="100%" alt="آزمایشگاه DNS داخل مرورگر"/></p>
 
-</div>
+<p align="center"><img src="assets/pimx-readme/03-race.fa.svg" width="100%" alt="مسابقه، به زبان تصویر"/></p>
 
-# PIMX PASS DNS
+<p align="center"><img src="assets/pimx-readme/04-spotlight.fa.svg" width="100%" alt="عددی که میشه بهش اعتماد کرد"/></p>
 
-سرویس‌های DNS را روی اینترنت خودت با درخواست واقعی DNS-over-HTTPS مقایسه کن؛ با شبکهٔ سه‌بعدی زنده، مقایسه‌های ذخیره‌شده و راهنمای تنظیم دستگاه. تاریخچهٔ هر شبکه را نگه دار، DNS دلخواه اضافه کن و از نتایج خروجی بگیر.
+<p align="center"><img src="assets/pimx-readme/05-pipeline.fa.svg" width="100%" alt="یک درخواست، از نزدیک"/></p>
 
-## امکانات
+<p align="center"><img src="assets/pimx-readme/06-features.fa.svg" width="100%" alt="داخل آزمایشگاه"/></p>
 
-- اندازه‌گیری واقعی DoH، مقایسهٔ DNSها و شبکهٔ سه‌بعدی زنده
-- تاریخچهٔ محلی، علاقه‌مندی‌ها، ورود DNS دلخواه و خروجی JSON/CSV/TXT/PNG/QR
-- صفحه‌های خانه، آزمایش و راهنما؛ فارسی و انگلیسی، دو پوسته و PWA آفلاین
+<p align="center"><img src="assets/pimx-readme/07-spotlight.fa.svg" width="100%" alt="نگهبانی روی لبه‌ی شبکه"/></p>
 
-## از مقایسه تا تنظیم دستگاه
+<p align="center"><img src="assets/pimx-readme/08-flow.fa.svg" width="100%" alt="دو مسیر متفاوت"/></p>
 
-۱. معرفی را در `/` بخوان و از آنجا وارد آزمایشگاه `/test/` شو.
-۲. منبع DNS را انتخاب کن یا فهرست خودت را وارد کن؛ آزمایش را اجرا کن و نتایج اندازه‌گیری‌شده را مقایسه کن.
-۳. مجموعه را ذخیره کن یا خروجی بگیر و برای تنظیم دستگاه به `/guide/` برو. مسیرهای انگلیسی `/en/`، `/en/test/` و `/en/guide/` هستند.
+<p align="center"><img src="assets/pimx-readme/09-features.fa.svg" width="100%" alt="عددها یعنی چی"/></p>
 
-رابط آبی کبالت و گرافیتی، پوستهٔ روشن و تاریک، فهرست‌های جست‌وجوپذیر قابل استفاده با کیبورد و پشتیبانی از کاهش حرکت دارد. تاریخچه، تنظیمات و مجموعه‌ها در همین مرورگر نگه داشته می‌شوند.
+<p align="center"><img src="assets/pimx-readme/10-privacy.fa.svg" width="100%" alt="شبکه‌ی تو مال خودت می‌مونه"/></p>
 
-## معنی اندازه‌گیری‌ها
+<p align="center"><img src="assets/pimx-readme/11-config.fa.svg" width="100%" alt="اتصال‌های Cloudflare"/></p>
 
-آزمایش DoH درخواست واقعی DNS-over-HTTPS می‌فرستد. دسترسی HTTPS جداگانه مشخص می‌شود؛ مرورگر نمی‌تواند DNS خام UDP یا همهٔ پروتکل‌های رمزگذاری‌شده را آزمایش کند. نتیجه به اینترنت شما، پشتیبانی مقصد و CORS وابسته است. برنامه تنظیم DNS سیستم را تغییر نمی‌دهد و کاهش پینگ بازی را تضمین نمی‌کند.
+<p align="center"><img src="assets/pimx-readme/12-commands.fa.svg" width="100%" alt="اسکریپت‌ها"/></p>
 
-پایش زمان‌بندی‌شده به Worker جداگانهٔ Cloudflare و اتصال مشترک `MONITOR_KV` نیاز دارد. مسیر شبکهٔ این پایش با اتصال مرورگر شما متفاوت است و ساخت فرانت‌اند به‌تنهایی آن را فعال نمی‌کند.
+<a id="quick-start"></a>
 
-## اجرای محلی
+<p align="center"><img src="assets/pimx-readme/13-quick.fa.svg" width="100%" alt="خودت اجراش کن"/></p>
 
-Node.js نسخهٔ 22.12 یا جدیدتر لازم است.
+<div dir="ltr">
 
 ```sh
 npm ci
 npm run dev
+
+# checks
+npm run lint
+npm run build
+npm test
+
+# deploy (after npx wrangler login)
+npm run deploy
+npm run deploy:monitor
 ```
 
-| فرمان | کاربرد |
-| --- | --- |
-| `npm run lint` | بررسی TypeScript |
-| `npm run build` | ساخت نسخهٔ نهایی و شش صفحهٔ محلی‌سازی‌شده |
-| `npm run preview` | پیش‌نمایش نسخهٔ نهایی |
-| `npm test` | آزمون‌های مرورگر و اندازه‌گیری با Playwright |
-| `npm run deploy` | ساخت و انتشار فرانت‌اند Pages |
-| `npm run deploy:monitor` | انتشار Worker پایش با تنظیمات مستقل |
+</div>
 
-## استقرار و کد
+<p align="center"><img src="assets/pimx-readme/14-tree.fa.svg" width="100%" alt="نقشه‌ی پروژه"/></p>
 
-پوشهٔ `dist` را همراه `functions/` روی Cloudflare Pages منتشر کنید. نصب و پیمایش آفلاین به ساخت نهایی و HTTPS نیاز دارد. API اختیاری آمار تنظیمات استقرار خودش را دارد.
+<p align="center"><img src="assets/pimx-readme/15-features.fa.svg" width="100%" alt="۲۲ آزمون چی رو بررسی می‌کنن"/></p>
 
-[راهنمای استقرار](DEPLOYMENT.md) · [راهنمای آزمایشگاه](LAB_GUIDE.fa.md) · [سرویس‌های اندازه‌گیری](services/) · [کد پایش](cloudflare/)
+<p align="center"><img src="assets/pimx-readme/16-faq.fa.svg" width="100%" alt="پرسش و پاسخ"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_DNS) · [PIMX](https://github.com/MOHAMMADREZAABEDINPOOR) · [Portfolio](https://pimx.pages.dev/)
+<p align="center"><img src="assets/pimx-readme/17-timeline.fa.svg" width="100%" alt="از جست‌وجوگر تا آزمایشگاه"/></p>
+
+<p align="center"><img src="assets/pimx-readme/18-activity.fa.svg" width="100%" alt="ردپای کامیت‌ها"/></p>
+
+<p align="center"><img src="assets/pimx-readme/19-related.fa.svg" width="100%" alt="ابزارهای شبکه‌ی دیگه‌ی PIMX"/></p>
+
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_BOT"><img src="assets/pimx-readme/btn-rel0.fa.svg" height="46" alt="PIMX PASS BOT"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_PANEL"><img src="assets/pimx-readme/btn-rel1.fa.svg" height="46" alt="PIMX PASS PANEL"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_NODE"><img src="assets/pimx-readme/btn-rel2.fa.svg" height="46" alt="PIMX NODE"/></a>
+</p>
+
+<p align="center"><img src="assets/pimx-readme/20-credits.fa.svg" width="100%" alt="اعتبار و مجوز"/></p>
+
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.fa.svg" width="100%" alt="بخشی از خانواده‌ی PIMX"/></a></p>
+
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.fa.svg" height="52" alt="PIMX"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
+
+</div>
